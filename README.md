@@ -81,9 +81,9 @@
 **Latest commits**
 
 <!-- recent:start -->
+- [`47092cd`](https://github.com/Emyol/MielPortfolio/commit/47092cdf1e155e857aa88b2278237b00b1967f7f) **MielPortfolio**: docs\(daily\): explain the published cache and seed fallbacks in reposi…
 - [`8515bb3`](https://github.com/Emyol/CreativePortfolio/commit/8515bb384a8e921182caf04bce3b524e4f2f16ae) **CreativePortfolio**: docs\(daily\): explain the reel easing, rest snap and angle wrap in ree…
 - [`674ac6b`](https://github.com/Emyol/SA-DTR-Maker/commit/674ac6b8998a9f06814e39daedb54110cd8ea19a) **SA-DTR-Maker**: docs: update current state after push
-- [`3e2a59e`](https://github.com/Emyol/SA-DTR-Maker/commit/3e2a59e729c23de884588146f28092e755221677) **SA-DTR-Maker**: docs: add project agent docs \(current state, security, discussion board\)
 <!-- recent:end -->
 
 <picture>
