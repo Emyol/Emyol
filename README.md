@@ -81,9 +81,9 @@
 **Latest commits**
 
 <!-- recent:start -->
+- [`bdce025`](https://github.com/Emyol/MielPortfolio/commit/bdce02551233cf45468ede67e2d8681cee7b4183) **MielPortfolio**: docs\(daily\): explain the config fallback, token check and owner allow…
 - [`9e06826`](https://github.com/Emyol/CreativePortfolio/commit/9e06826e9bba2fa334068f2696bda936cecda1b1) **CreativePortfolio**: docs\(daily\): explain the cached default, unlock listeners and ramp fl…
 - [`09d310b`](https://github.com/Emyol/MielPortfolio/commit/09d310b035f54212e1c994afa595365ba695eb78) **MielPortfolio**: feat: tools rise as ASCII bubbles in About \(\#15\)
-- [`bea77d8`](https://github.com/Emyol/MielPortfolio/commit/bea77d8a3e54e0494c69c380d13bbabf59533bb8) **MielPortfolio**: docs\(daily\): explain the revision check, error mapping and cache expi…
 <!-- recent:end -->
 
 <picture>
